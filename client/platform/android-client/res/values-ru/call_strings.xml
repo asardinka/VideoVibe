@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vv_call_channel">Звонки VideoVibe</string>
+    <string name="vv_call_active">Идёт звонок</string>
+    <string name="vv_call_reconnecting">Восстановление связи…</string>
+    <string name="vv_call_in_progress">Микрофон выключен</string>
+    <string name="vv_call_microphone_on">Микрофон включён</string>
+    <string name="vv_call_mute">Выкл. микрофон</string>
+    <string name="vv_call_unmute">Вкл. микрофон</string>
+    <string name="vv_call_open">К звонку</string>
+    <string name="vv_call_unlock">Разблокируйте телефон для включения микрофона.</string>
+    <string name="vv_call_notifications_off">Уведомления о звонке выключены. Включите их в разделе «Настройки → Звук → Уведомления о звонке».</string>
+    <string name="vv_call_leave">Выйти из звонка</string>
+    <string name="vv_viewer_back">Назад</string>
+    <string name="vv_viewer_hide">Скрыть</string>
+    <string name="vv_viewer_pip">Картинка в картинке</string>
+</resources>

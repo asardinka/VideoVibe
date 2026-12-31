@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vv_call_channel">VideoVibe calls</string>
+    <string name="vv_call_active">Ongoing call</string>
+    <string name="vv_call_reconnecting">Reconnecting…</string>
+    <string name="vv_call_in_progress">Microphone off</string>
+    <string name="vv_call_microphone_on">Microphone on</string>
+    <string name="vv_call_mute">Mute</string>
+    <string name="vv_call_unmute">Unmute</string>
+    <string name="vv_call_open">Open call</string>
+    <string name="vv_call_unlock">Unlock your phone to turn on the microphone.</string>
+    <string name="vv_call_notifications_off">Call notifications are off. Enable them in Settings → Sound → Call notifications.</string>
+    <string name="vv_call_leave">Leave call</string>
+    <string name="vv_viewer_back">Back</string>
+    <string name="vv_viewer_hide">Hide screen</string>
+    <string name="vv_viewer_pip">Picture in picture</string>
+</resources>

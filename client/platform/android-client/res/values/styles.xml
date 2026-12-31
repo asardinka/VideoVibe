@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="VideoVibeTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0d0f14</item>
+        <item name="android:statusBarColor">#151922</item>
+        <item name="android:navigationBarColor">#0d0f14</item>
+        <!-- Qt 6.8 lays out the client inside the system bars. -->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
