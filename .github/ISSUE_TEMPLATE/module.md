@@ -22,4 +22,4 @@ title: "[Модуль] "
 Укажите поддерживаемые системы, зависимости, лицензию и способ повторить проверку.
 Опишите поведение при потере связи и одновременной правке в двух окнах.
 
-Подробные требования доступны в [руководстве](https://github.com/asardinka/VideoVibe/blob/main/MODULES.md).
+Подробные требования доступны в [руководстве](https://github.com/asardinka/VideoVibe/blob/main/docs/modules/development.md).
